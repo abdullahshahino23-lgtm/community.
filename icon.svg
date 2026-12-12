@@ -1,22 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
 <rect width="1024" height="1024" fill="#073d2a"/>
-<circle cx="512" cy="430" r="380" fill="none" stroke="#d4af37" stroke-opacity=".12" stroke-width="3"/>
-<circle cx="512" cy="240" r="120" fill="#d4af37"/>
-<circle cx="512" cy="240" r="80" fill="#e6c35a"/>
-<polygon points="400,330 110,790 690,790" fill="#c49a3f"/>
-<polygon points="400,330 400,790 690,790" fill="#a07628"/>
-<polyline points="110,790 400,330 690,790" fill="none" stroke="#f0d68c" stroke-width="10"/>
-<path d="M790 800 Q760 580 700 370" fill="none" stroke="#c49a3f" stroke-width="30" stroke-linecap="round"/>
-<g fill="none" stroke="#2ea05a" stroke-width="26" stroke-linecap="round">
-<path d="M700 370 Q560 300 455 385"/>
-<path d="M700 370 Q610 270 500 300"/>
-<path d="M700 370 Q700 250 790 235"/>
-<path d="M700 370 Q800 265 905 310"/>
-<path d="M700 370 Q845 330 935 430"/>
+<circle cx="512" cy="300" r="340" fill="none" stroke="#d4af37" stroke-opacity=".35" stroke-width="3"/>
+<circle cx="512" cy="165" r="95" fill="#d4af37"/>
+<circle cx="512" cy="165" r="63" fill="#e6c35a"/>
+<polygon points="400,255 110,560 690,560" fill="#c49a3f"/>
+<polygon points="400,255 400,560 690,560" fill="#a07628"/>
+<polyline points="110,560 400,255 690,560" fill="none" stroke="#f0d68c" stroke-width="8"/>
+<path d="M790 565 Q765 420 700 280" fill="none" stroke="#c49a3f" stroke-width="26" stroke-linecap="round"/>
+<g fill="none" stroke="#2ea05a" stroke-width="22" stroke-linecap="round">
+<path d="M700 280 Q560 225 455 295"/>
+<path d="M700 280 Q610 195 500 220"/>
+<path d="M700 280 Q700 175 790 165"/>
+<path d="M700 280 Q800 195 905 235"/>
+<path d="M700 280 Q845 255 935 335"/>
 </g>
-<g fill="#b23a32"><circle cx="672" cy="398" r="20"/><circle cx="700" cy="415" r="20"/><circle cx="728" cy="398" r="20"/></g>
-<polygon points="170,128 186,168 228,150 200,186 240,196 200,210 224,244 186,224 170,262 154,224 116,244 140,210 100,196 140,186 112,150 154,168" fill="#f0d68c"/>
-<rect y="800" width="1024" height="60" fill="#0a5037"/>
-<rect y="860" width="1024" height="40" fill="#d4af37"/>
-<rect y="900" width="1024" height="40" fill="#b23a32"/>
+<g fill="#b23a32"><circle cx="672" cy="305" r="17"/><circle cx="700" cy="320" r="17"/><circle cx="728" cy="305" r="17"/></g>
+<polygon points="150,58 166,98 208,80 180,116 220,126 180,140 204,174 166,154 150,192 134,154 96,174 120,140 80,126 120,116 92,80 134,98" fill="#f0d68c"/>
+<text x="512" y="715" text-anchor="middle" direction="rtl" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="118" font-weight="800" fill="#ffffff">الجالية المصرية</text>
+<text x="512" y="875" text-anchor="middle" direction="rtl" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="122" font-weight="800" fill="#f0d68c">بنجران</text>
+<rect y="952" width="1024" height="36" fill="#d4af37"/>
+<rect y="988" width="1024" height="36" fill="#b23a32"/>
 </svg>
