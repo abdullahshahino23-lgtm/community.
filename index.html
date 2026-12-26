@@ -1045,5 +1045,9 @@ render();
 <!-- shahino-visitor-counter -->
 <div id="shahino-vc" style="text-align:center;margin:22px auto 100px;font-family:inherit"><span style="display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;border:1.5px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);font-weight:700;font-size:15px">👁 عدد الزوار: <b id="shahino-vc-num">…</b></span></div>
 <script>(function(){if(location.protocol.indexOf('http')!==0)return;var K='shahino-vc-najran-community',c=false;try{c=localStorage.getItem(K)==='1'}catch(e){}function hide(){var el=document.getElementById('shahino-vc');if(el)el.style.display='none'}fetch('https://countapi.mileshilliard.com/api/v1/'+(c?'get':'hit')+'/shahino-apps-2026-najran-community').then(function(r){return r.json()}).then(function(d){if(d&&typeof d.value==='number'){document.getElementById('shahino-vc-num').textContent=d.value.toLocaleString('ar-EG');try{localStorage.setItem(K,'1')}catch(e){}}else hide()}).catch(hide)})();</script>
+
+<!-- shahino-offline-banner 2026-12-26 -->
+<div id="shahino-offline" role="alert" style="display:none;position:fixed;top:0;left:0;right:0;z-index:100000;background:#b7791f;color:#fff;text-align:center;padding:10px 16px;font-weight:800;font-size:15px;font-family:inherit">⚠️ انقطع الاتصال بالإنترنت — قد لا تكون البيانات المعروضة محدّثة. سيختفي هذا التنبيه عند عودة الاتصال.</div>
+<script>(function(){var el=document.getElementById('shahino-offline');function upd(){el.style.display=navigator.onLine?'none':'block'}window.addEventListener('online',upd);window.addEventListener('offline',upd);upd()})();</script>
 </body>
 </html>
